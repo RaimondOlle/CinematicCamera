@@ -1,0 +1,13 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/Cinematics/LS_ShipLanding.uasset",
+				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/Maps/BaseMap.umap"
+			]
+		}
+	]
+}
