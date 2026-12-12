@@ -6,7 +6,9 @@
 			"description": "Default Uncontrolled Changelist",
 			"files": [
 				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/Cinematics/LS_ShipLanding.uasset",
-				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/Maps/BaseMap.umap"
+				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/Maps/BaseMap.umap",
+				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/FX_Niagra_blowing_particles.uasset",
+				"C:/Users/raimondo/Downloads/Cin_n_FX_Base (1)/Cin_n_FX_Base 5.6/Content/ExampleContent/Effects/FX_Niagra_blowing_particles.uasset"
 			]
 		}
 	]
